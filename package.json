@@ -6,10 +6,9 @@
     "start": "node index.cjs"
   },
   "dependencies": {
-    "@gabrielmaialva33/discord-video-stream": "^1.2.1",
-    "discord.js-selfbot-v13": "^13.13.0",
-    "libsodium-wrappers": "^0.7.15",
-    "tweetnacl": "^1.0.3"
+    "@gabrielmaialva33/discord-video-stream": "latest",
+    "discord.js-selfbot-v13": "latest",
+    "libsodium-wrappers": "latest",
+    "tweetnacl": "latest"
   }
 }
-
